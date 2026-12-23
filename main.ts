@@ -13,6 +13,12 @@ if (line.length > 160) {
 if (line.trim().length === 0) {
   throw new Error("Entry must not be empty.");
 }
+if (line !== line.trim()) {
+  throw new Error("Entry must not have leading or trailing whitespace.");
+}
+if (/[\t\u0000-\u001f\u007f]/.test(line)) {
+  throw new Error("Entry must not contain tabs or control characters.");
+}
 
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outputDir, { recursive: true });
