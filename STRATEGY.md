@@ -8,3 +8,5 @@ The twist is role reversal: the device built to prevent oversleeping oversleeps.
 
 ## Character budget
 Limit: 160 characters, single line. The entry uses 119 characters, leaving 41 characters of headroom while keeping both timed details and the closing twist.
+
+Validated locally before submission.
